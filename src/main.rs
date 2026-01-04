@@ -1,13 +1,7 @@
 fn main(){
-    for i in 1..=10{
-        analyze_number(i);
+    let name = String::from("Charles");
+    print_name(name);
     }
-
-}
-fn analyze_number(num: i32){
-    if num % 2 == 0 {
-        println!("Number; {} is even", num);
-    }else{
-        println!("Number; {} is odd", num);
-    }
+    fn print_name(n: String){
+        println!("{}", n);
     }
